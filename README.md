@@ -1,33 +1,28 @@
-### 💻 기술스택
+## 💻 Tech Stack
 
-**Frontend**
-
+### Languages
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,js,react,nextjs,flutter" height="45" />
+  <img src="https://skillicons.dev/icons?i=java,c,js,html" height="45" />
 </div>
 
-<br>
-
-**Backend**
-
+### Frontend
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,spring,java,c" height="45" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter" height="45" />
 </div>
 
-<br>
-
-**Database**
-
+### Backend
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mysql" height="45" />
+  <img src="https://skillicons.dev/icons?i=nodejs,spring" height="45" />
 </div>
 
-<br>
-
-**Tools**
-
+### Database
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,notion,vscode" height="45" />
+  <img src="https://skillicons.dev/icons?i=mysql,supabase" height="45" />
+</div>
+
+### Tools
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,notion" height="45" />
 </div>
 
 ---
